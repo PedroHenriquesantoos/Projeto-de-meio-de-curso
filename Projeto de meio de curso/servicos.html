@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela cifras</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<section>
+    <header>
+        <h1>
+            All Cifras
+        </h1>
+            <nav>
+                <p><a href="index.html">Voltar</a></p>
+            </nav>
+        <h2>   
+            Musicas, atores, tons, Dificuldades você encontra aqui
+        </h2>
+    </header>
+</section>
+    <meta charset="UTF-8">
+    <title>All Cifras - Lista de Músicas</title>
+    <style>
+        /* Estilos para o All Cifras */
+        .all-cifras-container {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+
+        .tabela-cifras {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden; /* Para arredondar as bordas da tabela */
+        }
+
+        .tabela-cifras thead {
+            background-color: #19a184; /* Azul escuro profissional */
+            color: #ffffff;
+        }
+
+        .tabela-cifras th {
+            padding: 15px;
+            text-align: left;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .tabela-cifras td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        /* Efeito de listras (Zebra) */
+        .tabela-cifras tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        /* Efeito ao passar o mouse */
+        .tabela-cifras tbody tr:hover {
+            background-color: #e9ecef;
+            transition: 0.3s;
+        }
+
+        /* Estilo para as etiquetas de dificuldade */
+        .nivel {
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .facil { background-color: #27ae60; }
+        .media { background-color: #f39c12; }
+
+        .tom-musica {
+            font-weight: bold;
+            color: #c0392b;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body>
+
+<div class="all-cifras-container">
+    <main>
+        <section>
+            <table class="tabela-cifras">
+                <thead>
+                    <tr>
+                        <th>Música</th>
+                        <th>Artista</th>
+                        <th>Tom</th>
+                        <th>Nível</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Porque ele vive</td>
+                        <td>Harpa Cristã</td>
+                        <td class="tom-musica">A</td>
+                        <td><span class="nivel facil">Fácil</span></td>
+                    </tr>
+                    <tr>
+                        <td>Quem é esse</td>
+                        <td>Julliany Souza</td>
+                        <td class="tom-musica">C#m</td>
+                        <td><span class="nivel media">Média</span></td>
+                    </tr>
+                    <tr>
+                        <td>Tudo é perda</td>
+                        <td>Felipe Rodrigues</td>
+                        <td class="tom-musica">C</td>
+                        <td><span class="nivel media">Média</span></td>
+                    </tr>
+                    <tr>
+                        <td>Bondade de Deus</td>
+                        <td>Isaias Saad</td>
+                        <td class="tom-musica">C</td>
+                        <td><span class="nivel facil">Fácil</span></td>
+                    </tr>
+                    <tr>
+                        <td>Oh quão lindo esse nome é</td>
+                        <td>Ana Nóbrega</td>
+                        <td class="tom-musica">C</td>
+                        <td><span class="nivel facil">Fácil</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</div>
+
+<footer>&copy;Desenvolvido por: Pedro Herique Santos Silva</footer>
+</body>
+</html>
